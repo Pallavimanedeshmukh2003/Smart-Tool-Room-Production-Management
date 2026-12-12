@@ -1,0 +1,16 @@
+# Java build files
+**/target/
+**/build/
+
+# Eclipse / STS workspace
+.metadata/
+
+# ZIP files
+*.zip
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
